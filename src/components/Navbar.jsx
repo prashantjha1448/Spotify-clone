@@ -15,7 +15,7 @@ const Navbar = () => {
     navigate("/auth/login")
   }
 
-  // Get initials for avatar
+  
   const initials = user?.username
     ? user.username.slice(0, 2).toUpperCase()
     : user?.emailOrUsername?.slice(0, 2).toUpperCase() || "SP"
